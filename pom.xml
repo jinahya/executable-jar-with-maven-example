@@ -370,7 +370,7 @@
       <properties>
         <!-- https://central.sonatype.com/artifact/io.quarkus.platform/quarkus-bom/versions -->
         <!--        <version.io.quarkus.platform>3.29.2</version.io.quarkus.platform>-->
-        <version.io.quarkus.platform>3.40.1.2</version.io.quarkus.platform>
+        <version.io.quarkus.platform>4.0.1</version.io.quarkus.platform>
       </properties>
       <dependencyManagement>
         <dependencies>
@@ -394,7 +394,7 @@
               <skipOriginalJarRename>true</skipOriginalJarRename> <!-- keep the original jar without .origin -->
               <properties>
                 <quarkus.native.container-build>false</quarkus.native.container-build>
-                <quarkus.package.type>uber-jar</quarkus.package.type>
+                <quarkus.package.jar.type>uber-jar</quarkus.package.jar.type>
                 <quarkus.package.main-class>${mainClass}</quarkus.package.main-class>
                 <quarkus.package.output-directory>${project.build.directory}</quarkus.package.output-directory>
                 <quarkus.package.runner-suffix>-quarkus</quarkus.package.runner-suffix>
